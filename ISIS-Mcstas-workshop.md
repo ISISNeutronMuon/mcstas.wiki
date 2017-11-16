@@ -1,0 +1,1 @@
+Back in April 2017 we held an ISIS Mcstas workshop which was very successful with over 30 ISIS attendees. However, it was clear that there are many people at ISIS doing simulations were using outdated components or not using components correctly. Having all teh correct components   
