@@ -1,5 +1,5 @@
 
-Welcome to the ISIS Mcstas group. These pages are here to make it easier for people to do McStas simulations of instruments at the ISIS facility. As well as example ISIS instrument files, all the latest moderator files and components you need to get started can be found here, as well as who to contact if you get stuck.
+Welcome to the ISIS Mcstas group. These pages have been created to make it easier to do McStas simulations of ISIS instruments. So these pages contain example ISIS instrument files plus all the latest moderator files and components you need to get started, as well as who to contact if you get stuck. Please note, these pages are not intended to teach Mcstas. Please go to the official [Mcstas website](http://mcstas.org/) for more information on downloading and using Mcstas. 
 
 If you have any comments on how to improve these pages then contact Rob Bewley.
 
