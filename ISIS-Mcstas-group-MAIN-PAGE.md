@@ -3,8 +3,8 @@ Welcome to the ISIS Mcstas group. These pages have been created to make it easie
 
 If you have any comments on how to improve these pages then contact Rob Bewley.
 
-* How to use the ISIS moderator component
-* The latest ISIS moderator files
-* ISIS instrument files
-* The ISIS Mcstas workshop
-* Who to contact
+* [How to use the ISIS moderator component]
+* [The latest ISIS moderator files]
+* [ISIS instrument files]
+* [The ISIS Mcstas workshop](https://github.com/ISISNeutronMuon/mcstas/wiki/ISIS-Mcstas-workshop)
+* [Who to contact]
