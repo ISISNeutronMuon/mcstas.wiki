@@ -20,3 +20,5 @@ INPUT PARAMETERS:
  * xw:       (m)   Width of focusing rectangle
  * yh:       (m)   Height of focusing rectangle
  * dist:     (m)   Distance from source surface to the focusing rectangle
+
+Note: By setting the E0, E1 and focusing window parameters correctly you will maximise the efficiency of your simulations. So if you have a high speed chopper which only lets through neutrons close to 5 mev then set E0=4.9 mev and E1=5.1 meV. Be careful that the energy width is wide enough so you are not under illuminating the chopper ! Similarly if you have a 1cm2 sample at 10m from the moderator and absorbing collimation down your beam line then set you focus window such that xw=1 yh=1 and dist=10. Its important to put the collimation in though in your simulations otherwise your 1cm2 sample will see the whole moderator face and the beam divergence will be wrong. 
