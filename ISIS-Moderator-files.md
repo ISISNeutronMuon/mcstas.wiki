@@ -1,4 +1,4 @@
-This page contains all the latest ISIS moderator files needed for simulation. Please make sure you are using the latest [moderator component](https://www.dropbox.com/sh/4oogylcevtstvtb/AAAM_DONk9HOI5t1Y8bdzSbHa?dl=0).
+This page contains all the latest ISIS moderator files needed for simulation. Please make sure you are using the latest [moderator component]().
 Just click on the links which will take you to a site where you can download the files. If for some reason you cannot find the file you want here or are having problems downloading then you can try getting it from the neutronics site \\\isis\shares\NeutronicsTeam
 
 ***
