@@ -1,4 +1,4 @@
-*[Main Page](https://github.com/ISISNeutronMuon/mcstas/wiki/ISIS-Mcstas-group-MAIN-PAGE)
+* [Main Page](https://github.com/ISISNeutronMuon/mcstas/wiki/ISIS-Mcstas-group-MAIN-PAGE)
 * [How to use the ISIS moderator component](https://github.com/ISISNeutronMuon/mcstas/wiki/How-to-Use-the-ISIS-moderator-component)
 * [The latest ISIS moderator files](https://github.com/ISISNeutronMuon/mcstas/wiki/ISIS-Moderator-files)
 * [ISIS instrument files](https://github.com/ISISNeutronMuon/mcstas/wiki/ISIS-instrument-files)
