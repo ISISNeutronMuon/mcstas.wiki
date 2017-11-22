@@ -2,16 +2,13 @@ Back in April 2017 we held an ISIS Mcstas workshop which was very successful wit
 
 ***
 
-<img src="https://github.com/ISISNeutronMuon/mcstas/blob/master/17EC1823_McStas%20workshop.jpg" width="80%"  align="center" >
+<img src="https://github.com/ISISNeutronMuon/mcstas/blob/master/17EC1823_McStas%20workshop.jpg" width="100%"  align="center" >
 Workshop attendees
 <br><br>
 
+<img src="https://github.com/ISISNeutronMuon/mcstas/blob/master/17EC1828_McStas%20workshop.jpg" width="100%"  align="right" >
+Everybody working hard
+<br><br>
 
-People working
-<img src="https://github.com/ISISNeutronMuon/mcstas/blob/master/17EC1828_McStas%20workshop.jpg" width="80%"  align="right" >
-
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-
-<img src="https://github.com/ISISNeutronMuon/mcstas/blob/master/17EC1830_McStas%20workshop.jpg" width="80%"  align="right" >
-
+<img src="https://github.com/ISISNeutronMuon/mcstas/blob/master/17EC1830_McStas%20workshop.jpg" width="100%"  align="right" >
 Peter has seen the light
